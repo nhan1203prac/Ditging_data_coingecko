@@ -302,7 +302,7 @@ def run_scheduler():
         time.sleep(1)
 
 if __name__ == "__main__":
-    time.sleep(5)
+    time.sleep(15)
     try:
         test_path = os.path.join(MODEL_DIR, f"{TARGET_COINS[0]}_price.pkl")
         if not os.path.exists(test_path):
